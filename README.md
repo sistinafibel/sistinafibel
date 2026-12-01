@@ -49,7 +49,7 @@
 
 <br/>
 
-
+<img width="100%" src="https://raw.githubusercontent.com/sistinafibel/sistinafibel/main/cards/ai-usage-full.svg" alt="AI coding usage" />
 
 <br/>
 
