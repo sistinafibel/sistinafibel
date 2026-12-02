@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "windows-home",
-  "updatedAt": "2026-12-01T06:02:13.149Z",
+  "updatedAt": "2026-12-02T00:42:27.025Z",
   "totals": {
-    "totalTokens": 43745077036,
-    "inputTokens": 96059016,
-    "outputTokens": 162900342,
-    "cacheCreationTokens": 920346919,
-    "cacheReadTokens": 42565770759,
-    "totalCost": 19638.139939805
+    "totalTokens": 43929437375,
+    "inputTokens": 96060972,
+    "outputTokens": 163740377,
+    "cacheCreationTokens": 925364463,
+    "cacheReadTokens": 42744271563,
+    "totalCost": 19750.817143305
   },
   "daily": [
     {
@@ -122,11 +122,11 @@
       "outputTokens": 14230,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 816896,
-      "totalCost": 0.8879703999999999,
+      "totalCost": 1.181113,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 0.8879703999999999,
+          "cost": 1.181113,
           "totalTokens": 0,
           "inputTokens": 69153,
           "outputTokens": 14230,
@@ -143,11 +143,11 @@
       "outputTokens": 103526,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 26172800,
-      "totalCost": 14.56954444,
+      "totalCost": 18.70908824,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 14.5242952,
+          "cost": 18.663839,
           "totalTokens": 0,
           "inputTokens": 545439,
           "outputTokens": 101694,
@@ -174,11 +174,11 @@
       "outputTokens": 228616,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 52191616,
-      "totalCost": 29.7162144,
+      "totalCost": 38.288348,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 29.7162144,
+          "cost": 38.288348,
           "totalTokens": 0,
           "inputTokens": 1066812,
           "outputTokens": 228616,
@@ -195,11 +195,11 @@
       "outputTokens": 159585,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 23504640,
-      "totalCost": 15.06008304,
+      "totalCost": 19.60720884,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 15.0356432,
+          "cost": 19.582769,
           "totalTokens": 0,
           "inputTokens": 632571,
           "outputTokens": 157643,
@@ -226,7 +226,7 @@
       "outputTokens": 940055,
       "cacheCreationTokens": 284441,
       "cacheReadTokens": 123360876,
-      "totalCost": 203.52954736,
+      "totalCost": 204.06614616000002,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6-astra",
@@ -250,7 +250,7 @@
         },
         {
           "modelName": "gpt-5.6-sol",
-          "cost": 1.6827552,
+          "cost": 2.219354,
           "totalTokens": 0,
           "inputTokens": 84542,
           "outputTokens": 23182,
@@ -2157,41 +2157,82 @@
     },
     {
       "period": "2026-12-01",
-      "totalTokens": 841707593,
-      "inputTokens": 5470,
-      "outputTokens": 3041410,
-      "cacheCreationTokens": 24858830,
-      "cacheReadTokens": 813801883,
-      "totalCost": 419.56713430000036,
+      "totalTokens": 890470542,
+      "inputTokens": 5896,
+      "outputTokens": 3175256,
+      "cacheCreationTokens": 26120068,
+      "cacheReadTokens": 861169322,
+      "totalCost": 443.4181398000006,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
-          "cost": 254.32883840000014,
+          "cost": 274.4206331999999,
           "totalTokens": 0,
-          "inputTokens": 4056,
-          "outputTokens": 1821766,
-          "cacheCreationTokens": 21014892,
-          "cacheReadTokens": 525377352,
+          "inputTokens": 4428,
+          "outputTokens": 1930779,
+          "cacheCreationTokens": 22121711,
+          "cacheReadTokens": 570654826,
           "totalCost": 0
         },
         {
           "modelName": "claude-fable-5-2",
-          "cost": 165.19729759999996,
+          "cost": 168.915214,
           "totalTokens": 0,
-          "inputTokens": 1412,
-          "outputTokens": 1219626,
-          "cacheCreationTokens": 3833815,
-          "cacheReadTokens": 288421308,
+          "inputTokens": 1464,
+          "outputTokens": 1244443,
+          "cacheCreationTokens": 3978032,
+          "cacheReadTokens": 290508050,
           "totalCost": 0
         },
         {
           "modelName": "claude-sonnet-5-5",
-          "cost": 0.040998299999999994,
+          "cost": 0.0822926,
           "totalTokens": 0,
-          "inputTokens": 2,
-          "outputTokens": 18,
-          "cacheCreationTokens": 10123,
-          "cacheReadTokens": 3223,
+          "inputTokens": 4,
+          "outputTokens": 34,
+          "cacheCreationTokens": 20325,
+          "cacheReadTokens": 6446,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-02",
+      "totalTokens": 135597390,
+      "inputTokens": 1530,
+      "outputTokens": 706189,
+      "cacheCreationTokens": 3756306,
+      "cacheReadTokens": 131133365,
+      "totalCost": 70.73765340000003,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 50.13142619999999,
+          "totalTokens": 0,
+          "inputTokens": 1276,
+          "outputTokens": 552393,
+          "cacheCreationTokens": 3076153,
+          "cacheReadTokens": 111803076,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 20.507080600000005,
+          "totalTokens": 0,
+          "inputTokens": 250,
+          "outputTokens": 153751,
+          "cacheCreationTokens": 655642,
+          "cacheReadTokens": 19323843,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 0.0991466,
+          "totalTokens": 0,
+          "inputTokens": 4,
+          "outputTokens": 45,
+          "cacheCreationTokens": 24511,
+          "cacheReadTokens": 6446,
           "totalCost": 0
         }
       ]
@@ -2203,11 +2244,11 @@
       "2026-05-31": 12.2365285,
       "2026-06-01": 13.181402,
       "2026-06-02": 0.60921,
-      "2026-08-20": 0.8879703999999999,
-      "2026-08-21": 14.56954444,
-      "2026-08-30": 29.7162144,
-      "2026-09-03": 15.06008304,
-      "2026-09-05": 190.97307436,
+      "2026-08-20": 1.181113,
+      "2026-08-21": 18.70908824,
+      "2026-08-30": 38.288348,
+      "2026-09-03": 19.60720884,
+      "2026-09-05": 191.50967316,
       "2026-09-06": 499.21440319999994,
       "2026-09-11": 1.9759852,
       "2026-09-12": 49.610600559999995,
