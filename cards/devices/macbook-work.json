@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook-work",
-  "updatedAt": "2026-12-04T00:37:09.143Z",
+  "updatedAt": "2026-12-05T00:37:08.177Z",
   "totals": {
-    "totalTokens": 22658571786,
-    "inputTokens": 12389174,
-    "outputTokens": 78968534,
-    "cacheCreationTokens": 322828719,
-    "cacheReadTokens": 22244161508,
-    "totalCost": 9816.9707838375
+    "totalTokens": 22813189675,
+    "inputTokens": 12730399,
+    "outputTokens": 79875988,
+    "cacheCreationTokens": 326963177,
+    "cacheReadTokens": 22393396260,
+    "totalCost": 9940.067034437501
   },
   "daily": [
     {
@@ -1609,21 +1609,41 @@
     },
     {
       "period": "2026-12-04",
-      "totalTokens": 1188322,
-      "inputTokens": 32,
-      "outputTokens": 17506,
-      "cacheCreationTokens": 156672,
-      "cacheReadTokens": 1014112,
-      "totalCost": 3.4100704,
+      "totalTokens": 155806211,
+      "inputTokens": 341257,
+      "outputTokens": 924960,
+      "cacheCreationTokens": 4291130,
+      "cacheReadTokens": 150248864,
+      "totalCost": 126.5063210000001,
       "modelBreakdowns": [
         {
           "modelName": "claude-fable-5-2",
-          "cost": 3.4100704,
+          "cost": 105.95405019999997,
           "totalTokens": 0,
-          "inputTokens": 32,
-          "outputTokens": 17506,
-          "cacheCreationTokens": 156672,
-          "cacheReadTokens": 1014112,
+          "inputTokens": 340520,
+          "outputTokens": 691010,
+          "cacheCreationTokens": 3463520,
+          "cacheReadTokens": 100954951,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 20.34934400000001,
+          "totalTokens": 0,
+          "inputTokens": 723,
+          "outputTokens": 233777,
+          "cacheCreationTokens": 777882,
+          "cacheReadTokens": 49271345,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 0.2029268,
+          "totalTokens": 0,
+          "inputTokens": 14,
+          "outputTokens": 173,
+          "cacheCreationTokens": 49728,
+          "cacheReadTokens": 22568,
           "totalCost": 0
         }
       ]
