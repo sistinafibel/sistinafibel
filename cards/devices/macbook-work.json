@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook-work",
-  "updatedAt": "2026-12-06T00:37:08.244Z",
+  "updatedAt": "2026-12-07T00:37:07.639Z",
   "totals": {
-    "totalTokens": 22813189675,
-    "inputTokens": 12730399,
-    "outputTokens": 79875988,
-    "cacheCreationTokens": 326963177,
-    "cacheReadTokens": 22393396260,
-    "totalCost": 9940.067034437501
+    "totalTokens": 22814135229,
+    "inputTokens": 12730425,
+    "outputTokens": 79889786,
+    "cacheCreationTokens": 327082596,
+    "cacheReadTokens": 22394208571,
+    "totalCost": 9942.6923286375
   },
   "daily": [
     {
@@ -1644,6 +1644,27 @@
           "outputTokens": 173,
           "cacheCreationTokens": 49728,
           "cacheReadTokens": 22568,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-07",
+      "totalTokens": 945554,
+      "inputTokens": 26,
+      "outputTokens": 13798,
+      "cacheCreationTokens": 119419,
+      "cacheReadTokens": 812311,
+      "totalCost": 2.6252942000000004,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 2.6252942000000004,
+          "totalTokens": 0,
+          "inputTokens": 26,
+          "outputTokens": 13798,
+          "cacheCreationTokens": 119419,
+          "cacheReadTokens": 812311,
           "totalCost": 0
         }
       ]
