@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "windows-home",
-  "updatedAt": "2026-12-14T00:42:31.484Z",
+  "updatedAt": "2026-12-15T00:42:27.553Z",
   "totals": {
-    "totalTokens": 51590024680,
-    "inputTokens": 111929065,
-    "outputTokens": 214851449,
-    "cacheCreationTokens": 1118923933,
-    "cacheReadTokens": 50144320233,
-    "totalCost": 25048.094744469996
+    "totalTokens": 52562253753,
+    "inputTokens": 120578110,
+    "outputTokens": 219090924,
+    "cacheCreationTokens": 1131303607,
+    "cacheReadTokens": 51091281112,
+    "totalCost": 25668.758101809995
   },
   "daily": [
     {
@@ -2730,51 +2730,82 @@
     },
     {
       "period": "2026-12-14",
-      "totalTokens": 791722964,
-      "inputTokens": 7053777,
-      "outputTokens": 3253012,
-      "cacheCreationTokens": 8573862,
-      "cacheReadTokens": 772842313,
-      "totalCost": 509.1570231600001,
+      "totalTokens": 1734419046,
+      "inputTokens": 15702530,
+      "outputTokens": 7393300,
+      "cacheCreationTokens": 20319015,
+      "cacheReadTokens": 1691004201,
+      "totalCost": 1109.9384303000018,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.3-astra",
-          "cost": 289.9267152,
+          "cost": 594.678072,
           "totalTokens": 0,
-          "inputTokens": 4717946,
-          "outputTokens": 1058523,
+          "inputTokens": 10145841,
+          "outputTokens": 2233438,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 524605568,
+          "cacheReadTokens": 1060434560,
           "totalCost": 0
         },
         {
           "modelName": "claude-fable-5-2",
-          "cost": 191.73764280000012,
+          "cost": 427.5094484000014,
           "totalTokens": 0,
-          "inputTokens": 1922,
-          "outputTokens": 1672775,
-          "cacheCreationTokens": 6828843,
-          "cacheReadTokens": 186153864,
+          "inputTokens": 4532,
+          "outputTokens": 3475553,
+          "cacheCreationTokens": 15104696,
+          "cacheReadTokens": 435291942,
           "totalCost": 0
         },
         {
           "modelName": "claude-opus-5-5",
-          "cost": 26.54671359999999,
+          "cost": 85.32975979999996,
           "totalTokens": 0,
-          "inputTokens": 546,
-          "outputTokens": 491885,
-          "cacheCreationTokens": 1745019,
-          "cacheReadTokens": 39908673,
+          "inputTokens": 2040,
+          "outputTokens": 1602649,
+          "cacheCreationTokens": 5158245,
+          "cacheReadTokens": 134622264,
           "totalCost": 0
         },
         {
           "modelName": "gpt-5.6-luna",
-          "cost": 0.94595156,
+          "cost": 2.4090918,
           "totalTokens": 0,
-          "inputTokens": 2333363,
-          "outputTokens": 29829,
+          "inputTokens": 5550101,
+          "outputTokens": 71989,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 22174208,
+          "cacheReadTokens": 60634240,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "cost": 0.012058300000000001,
+          "totalTokens": 0,
+          "inputTokens": 16,
+          "outputTokens": 9671,
+          "cacheCreationTokens": 56074,
+          "cacheReadTokens": 21195,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-15",
+      "totalTokens": 29532991,
+      "inputTokens": 292,
+      "outputTokens": 99187,
+      "cacheCreationTokens": 634521,
+      "cacheReadTokens": 28798991,
+      "totalCost": 19.881950200000013,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 19.881950200000013,
+          "totalTokens": 0,
+          "inputTokens": 292,
+          "outputTokens": 99187,
+          "cacheCreationTokens": 634521,
+          "cacheReadTokens": 28798991,
           "totalCost": 0
         }
       ]
@@ -2816,7 +2847,7 @@
       "2026-11-23": 30.655091640000002,
       "2026-12-05": 1.99087416,
       "2026-12-13": 313.8152696,
-      "2026-12-14": 290.93093876
+      "2026-12-14": 597.0871638000001
     },
     "Gemini": {},
     "Copilot": {}
