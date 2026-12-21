@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "windows-home",
-  "updatedAt": "2026-12-20T00:42:29.187Z",
+  "updatedAt": "2026-12-21T00:42:38.041Z",
   "totals": {
-    "totalTokens": 53561799033,
-    "inputTokens": 121977861,
-    "outputTokens": 228959317,
-    "cacheCreationTokens": 1166628317,
-    "cacheReadTokens": 52044233538,
-    "totalCost": 26621.43993065999
+    "totalTokens": 54748675451,
+    "inputTokens": 121989573,
+    "outputTokens": 234636998,
+    "cacheCreationTokens": 1194326104,
+    "cacheReadTokens": 53197722776,
+    "totalCost": 27189.217589254993
   },
   "daily": [
     {
@@ -2882,7 +2882,7 @@
         },
         {
           "modelName": "gpt-6.3-astra",
-          "cost": 24.0114124,
+          "cost": 24.011412400000005,
           "totalTokens": 0,
           "inputTokens": 344352,
           "outputTokens": 121742,
@@ -2996,41 +2996,72 @@
     },
     {
       "period": "2026-12-20",
-      "totalTokens": 140530629,
-      "inputTokens": 1434,
-      "outputTokens": 1570655,
-      "cacheCreationTokens": 4418896,
-      "cacheReadTokens": 134539644,
-      "totalCost": 133.5064304699999,
+      "totalTokens": 692623076,
+      "inputTokens": 7004,
+      "outputTokens": 4507088,
+      "cacheCreationTokens": 15581842,
+      "cacheReadTokens": 672527142,
+      "totalCost": 422.1816030649989,
       "modelBreakdowns": [
         {
           "modelName": "claude-fable-5-2",
-          "cost": 113.65597839999995,
+          "cost": 248.71127340000012,
           "totalTokens": 0,
-          "inputTokens": 1144,
-          "outputTokens": 1046151,
-          "cacheCreationTokens": 3143103,
-          "cacheReadTokens": 117962272,
+          "inputTokens": 2602,
+          "outputTokens": 2121876,
+          "cacheCreationTokens": 7197298,
+          "cacheReadTokens": 253699827,
           "totalCost": 0
         },
         {
           "modelName": "claude-opus-5-5",
-          "cost": 19.841711000000004,
+          "cost": 173.45713819999997,
           "totalTokens": 0,
-          "inputTokens": 284,
-          "outputTokens": 517523,
-          "cacheCreationTokens": 1236063,
-          "cacheReadTokens": 16549000,
+          "inputTokens": 4392,
+          "outputTokens": 2373778,
+          "cacheCreationTokens": 8327379,
+          "cacheReadTokens": 418794531,
           "totalCost": 0
         },
         {
           "modelName": "claude-haiku-5-5",
-          "cost": 0.00874107,
+          "cost": 0.013191465,
           "totalTokens": 0,
-          "inputTokens": 6,
-          "outputTokens": 6981,
-          "cacheCreationTokens": 39730,
-          "cacheReadTokens": 28372,
+          "inputTokens": 10,
+          "outputTokens": 11434,
+          "cacheCreationTokens": 57165,
+          "cacheReadTokens": 32784,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-21",
+      "totalTokens": 634783971,
+      "inputTokens": 6142,
+      "outputTokens": 2741248,
+      "cacheCreationTokens": 16534841,
+      "cacheReadTokens": 615501740,
+      "totalCost": 279.1024859999999,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 243.80651939999976,
+          "totalTokens": 0,
+          "inputTokens": 5788,
+          "outputTokens": 2572790,
+          "cacheCreationTokens": 15161402,
+          "cacheReadTokens": 582602787,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 35.29596659999999,
+          "totalTokens": 0,
+          "inputTokens": 354,
+          "outputTokens": 168458,
+          "cacheCreationTokens": 1373439,
+          "cacheReadTokens": 32898953,
           "totalCost": 0
         }
       ]
@@ -3073,7 +3104,7 @@
       "2026-12-05": 1.99087416,
       "2026-12-13": 313.8152696,
       "2026-12-14": 597.0871638000001,
-      "2026-12-17": 24.26186626,
+      "2026-12-17": 24.261866260000005,
       "2026-12-18": 18.4029047
     },
     "Gemini": {},
