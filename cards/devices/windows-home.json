@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "windows-home",
-  "updatedAt": "2026-12-23T00:42:35.809Z",
+  "updatedAt": "2026-12-24T00:42:35.371Z",
   "totals": {
-    "totalTokens": 56584143583,
-    "inputTokens": 122006871,
-    "outputTokens": 251101710,
-    "cacheCreationTokens": 1312949890,
-    "cacheReadTokens": 54898085112,
-    "totalCost": 28728.477725099994
+    "totalTokens": 57474746157,
+    "inputTokens": 123001378,
+    "outputTokens": 258581849,
+    "cacheCreationTokens": 1365916459,
+    "cacheReadTokens": 55727246471,
+    "totalCost": 29442.976827034992
   },
   "daily": [
     {
@@ -3129,31 +3129,92 @@
     },
     {
       "period": "2026-12-23",
-      "totalTokens": 305276699,
-      "inputTokens": 2790,
-      "outputTokens": 2517653,
-      "cacheCreationTokens": 26159065,
-      "cacheReadTokens": 276597191,
-      "totalCost": 299.8623251999993,
+      "totalTokens": 917883367,
+      "inputTokens": 994757,
+      "outputTokens": 7119229,
+      "cacheCreationTokens": 62077965,
+      "cacheReadTokens": 847691416,
+      "totalCost": 787.2054643600002,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-6",
-          "cost": 189.4402060000001,
+          "cost": 531.9766263999992,
           "totalTokens": 0,
-          "inputTokens": 1836,
-          "outputTokens": 1805964,
-          "cacheCreationTokens": 19997102,
-          "cacheReadTokens": 182308275,
+          "inputTokens": 6108,
+          "outputTokens": 5606191,
+          "cacheCreationTokens": 49116491,
+          "cacheReadTokens": 607500257,
           "totalCost": 0
         },
         {
           "modelName": "claude-fable-5-2",
-          "cost": 110.42211919999994,
+          "cost": 211.24048479999993,
           "totalTokens": 0,
-          "inputTokens": 954,
-          "outputTokens": 711689,
-          "cacheCreationTokens": 6161963,
-          "cacheReadTokens": 94288916,
+          "inputTokens": 1696,
+          "outputTokens": 1271748,
+          "cacheCreationTokens": 12539630,
+          "cacheReadTokens": 167455914,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.3-astra",
+          "cost": 43.8794812,
+          "totalTokens": 0,
+          "inputTokens": 986915,
+          "outputTokens": 174435,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 72516903,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "cost": 0.10887195999999998,
+          "totalTokens": 0,
+          "inputTokens": 38,
+          "outputTokens": 66855,
+          "cacheCreationTokens": 421844,
+          "cacheReadTokens": 218342,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-24",
+      "totalTokens": 277995906,
+      "inputTokens": 2540,
+      "outputTokens": 2878563,
+      "cacheCreationTokens": 17047669,
+      "cacheReadTokens": 258067134,
+      "totalCost": 227.15596277500003,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-6",
+          "cost": 169.78488440000035,
+          "totalTokens": 0,
+          "inputTokens": 1950,
+          "outputTokens": 2355892,
+          "cacheCreationTokens": 14695219,
+          "cacheReadTokens": 187799057,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 57.35666240000001,
+          "totalTokens": 0,
+          "inputTokens": 584,
+          "outputTokens": 514782,
+          "cacheCreationTokens": 2271385,
+          "cacheReadTokens": 70234302,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "cost": 0.014415975,
+          "totalTokens": 0,
+          "inputTokens": 6,
+          "outputTokens": 7889,
+          "cacheCreationTokens": 81065,
+          "cacheReadTokens": 33775,
           "totalCost": 0
         }
       ]
@@ -3197,7 +3258,8 @@
       "2026-12-13": 313.8152696,
       "2026-12-14": 597.0871638000001,
       "2026-12-17": 24.261866260000005,
-      "2026-12-18": 18.4029047
+      "2026-12-18": 18.4029047,
+      "2026-12-23": 43.8794812
     },
     "Gemini": {},
     "Copilot": {}
