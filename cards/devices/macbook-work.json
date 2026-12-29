@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook-work",
-  "updatedAt": "2026-12-28T00:37:11.931Z",
+  "updatedAt": "2026-12-29T00:37:10.164Z",
   "totals": {
-    "totalTokens": 33990897612,
-    "inputTokens": 15832304,
-    "outputTokens": 141455167,
-    "cacheCreationTokens": 620525518,
-    "cacheReadTokens": 33212526283,
-    "totalCost": 15907.608394822508
+    "totalTokens": 34105137248,
+    "inputTokens": 15833630,
+    "outputTokens": 142464567,
+    "cacheCreationTokens": 624607831,
+    "cacheReadTokens": 33321672880,
+    "totalCost": 16005.843082222507
   },
   "daily": [
     {
@@ -123,11 +123,11 @@
       "outputTokens": 26982,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 4602112,
-      "totalCost": 3.16346976,
+      "totalCost": 3.1634697600000004,
       "modelBreakdowns": [
         {
           "modelName": "gpt-5.6-terra",
-          "cost": 3.1581951999999998,
+          "cost": 3.1581952,
           "totalTokens": 0,
           "inputTokens": 168802,
           "outputTokens": 26837,
@@ -199,7 +199,7 @@
         },
         {
           "modelName": "gpt-5.6-luna",
-          "cost": 0.18061951999999998,
+          "cost": 0.18061952000000003,
           "totalTokens": 0,
           "inputTokens": 334678,
           "outputTokens": 2655,
@@ -1302,7 +1302,7 @@
         },
         {
           "modelName": "gpt-6.2-sol",
-          "cost": 3.1257360000000003,
+          "cost": 6.251472000000001,
           "totalTokens": 0,
           "inputTokens": 456752,
           "outputTokens": 78196,
@@ -1373,7 +1373,7 @@
         },
         {
           "modelName": "gpt-6.2-sol",
-          "cost": 14.5576234,
+          "cost": 29.1152468,
           "totalTokens": 0,
           "inputTokens": 695284,
           "outputTokens": 159197,
@@ -2451,31 +2451,62 @@
     },
     {
       "period": "2026-12-28",
-      "totalTokens": 6477722,
-      "inputTokens": 64,
-      "outputTokens": 53803,
-      "cacheCreationTokens": 444900,
-      "cacheReadTokens": 5978955,
-      "totalCost": 5.831306999999998,
+      "totalTokens": 120140685,
+      "inputTokens": 1376,
+      "outputTokens": 1059831,
+      "cacheCreationTokens": 4436404,
+      "cacheReadTokens": 114643074,
+      "totalCost": 103.17553079999983,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-6",
-          "cost": 4.3050774,
+          "cost": 35.9846432,
           "totalTokens": 0,
-          "inputTokens": 52,
-          "outputTokens": 50995,
-          "cacheCreationTokens": 278724,
-          "cacheReadTokens": 5275887,
+          "inputTokens": 496,
+          "outputTokens": 479298,
+          "cacheCreationTokens": 2327213,
+          "cacheReadTokens": 38894976,
           "totalCost": 0
         },
         {
           "modelName": "claude-opus-5-5",
-          "cost": 1.5262295999999995,
+          "cost": 3.9657861999999997,
           "totalTokens": 0,
-          "inputTokens": 12,
-          "outputTokens": 2808,
-          "cacheCreationTokens": 166176,
-          "cacheReadTokens": 703068,
+          "inputTokens": 52,
+          "outputTokens": 9104,
+          "cacheCreationTokens": 417611,
+          "cacheReadTokens": 2213051,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 63.22510139999997,
+          "totalTokens": 0,
+          "inputTokens": 828,
+          "outputTokens": 571429,
+          "cacheCreationTokens": 1691580,
+          "cacheReadTokens": 73535047,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-29",
+      "totalTokens": 576673,
+      "inputTokens": 14,
+      "outputTokens": 3372,
+      "cacheCreationTokens": 90809,
+      "cacheReadTokens": 482478,
+      "totalCost": 0.8904636,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 0.8904636,
+          "totalTokens": 0,
+          "inputTokens": 14,
+          "outputTokens": 3372,
+          "cacheCreationTokens": 90809,
+          "cacheReadTokens": 482478,
           "totalCost": 0
         }
       ]
@@ -2483,7 +2514,7 @@
   ],
   "toolDaily": {
     "Codex": {
-      "undefined": 14.93833036
+      "undefined": 29.495953760000003
     },
     "Gemini": {},
     "Copilot": {}
