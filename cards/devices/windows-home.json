@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "windows-home",
-  "updatedAt": "2026-12-29T00:42:53.726Z",
+  "updatedAt": "2026-12-30T00:42:53.483Z",
   "totals": {
-    "totalTokens": 63465308130,
-    "inputTokens": 132778223,
-    "outputTokens": 297149837,
-    "cacheCreationTokens": 1736780863,
-    "cacheReadTokens": 61298379314,
-    "totalCost": 34179.69420307501
+    "totalTokens": 63599301400,
+    "inputTokens": 133729092,
+    "outputTokens": 297614661,
+    "cacheCreationTokens": 1737932486,
+    "cacheReadTokens": 61429805268,
+    "totalCost": 34262.10834687501
   },
   "daily": [
     {
@@ -3425,31 +3425,41 @@
     },
     {
       "period": "2026-12-29",
-      "totalTokens": 20282787,
-      "inputTokens": 56711,
-      "outputTokens": 29390,
-      "cacheCreationTokens": 106692,
-      "cacheReadTokens": 20089994,
-      "totalCost": 10.2208678,
+      "totalTokens": 154276057,
+      "inputTokens": 1007580,
+      "outputTokens": 494214,
+      "cacheCreationTokens": 1258315,
+      "cacheReadTokens": 151515948,
+      "totalCost": 92.63501160000001,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.3-astra",
-          "cost": 9.069378,
+          "cost": 64.51661800000001,
           "totalTokens": 0,
-          "inputTokens": 56689,
-          "outputTokens": 21254,
+          "inputTokens": 1007168,
+          "outputTokens": 256208,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 19414265,
+          "cacheReadTokens": 115527385,
           "totalCost": 0
         },
         {
           "modelName": "claude-opus-5-6",
-          "cost": 1.1514898,
+          "cost": 7.836819799999998,
           "totalTokens": 0,
-          "inputTokens": 22,
-          "outputTokens": 8136,
-          "cacheCreationTokens": 106692,
-          "cacheReadTokens": 675729,
+          "inputTokens": 136,
+          "outputTokens": 84334,
+          "cacheCreationTokens": 738579,
+          "cacheReadTokens": 6905014,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 20.281573800000004,
+          "totalTokens": 0,
+          "inputTokens": 276,
+          "outputTokens": 153672,
+          "cacheCreationTokens": 519736,
+          "cacheReadTokens": 29083549,
           "totalCost": 0
         }
       ]
@@ -3497,7 +3507,7 @@
       "2026-12-23": 43.8794812,
       "2026-12-27": 43.016878399999996,
       "2026-12-28": 374.9754356,
-      "2026-12-29": 9.069378
+      "2026-12-29": 64.51661800000001
     },
     "Gemini": {},
     "Copilot": {}
