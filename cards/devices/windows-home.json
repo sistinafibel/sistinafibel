@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "windows-home",
-  "updatedAt": "2026-12-30T00:42:53.483Z",
+  "updatedAt": "2026-12-31T00:42:43.768Z",
   "totals": {
-    "totalTokens": 63599301400,
-    "inputTokens": 133729092,
-    "outputTokens": 297614661,
-    "cacheCreationTokens": 1737932486,
-    "cacheReadTokens": 61429805268,
-    "totalCost": 34262.10834687501
+    "totalTokens": 63939004203,
+    "inputTokens": 136305396,
+    "outputTokens": 299048233,
+    "cacheCreationTokens": 1742881062,
+    "cacheReadTokens": 61760549619,
+    "totalCost": 34484.436245330005
   },
   "daily": [
     {
@@ -3463,6 +3463,57 @@
           "totalCost": 0
         }
       ]
+    },
+    {
+      "period": "2026-12-30",
+      "totalTokens": 339702803,
+      "inputTokens": 2576304,
+      "outputTokens": 1433572,
+      "cacheCreationTokens": 4948576,
+      "cacheReadTokens": 330744351,
+      "totalCost": 222.32789845500002,
+      "modelBreakdowns": [
+        {
+          "modelName": "gpt-6.3-astra",
+          "cost": 136.3333456,
+          "totalTokens": 0,
+          "inputTokens": 2575258,
+          "outputTokens": 552459,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 234082304,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 44.3017492,
+          "totalTokens": 0,
+          "inputTokens": 554,
+          "outputTokens": 429814,
+          "cacheCreationTokens": 1045144,
+          "cacheReadTokens": 51912266,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-opus-5-6",
+          "cost": 41.6610436,
+          "totalTokens": 0,
+          "inputTokens": 476,
+          "outputTokens": 426776,
+          "cacheCreationTokens": 3755037,
+          "cacheReadTokens": 44655023,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "cost": 0.031760054999999995,
+          "totalTokens": 0,
+          "inputTokens": 16,
+          "outputTokens": 24523,
+          "cacheCreationTokens": 148395,
+          "cacheReadTokens": 94758,
+          "totalCost": 0
+        }
+      ]
     }
   ],
   "toolDaily": {
@@ -3507,7 +3558,8 @@
       "2026-12-23": 43.8794812,
       "2026-12-27": 43.016878399999996,
       "2026-12-28": 374.9754356,
-      "2026-12-29": 64.51661800000001
+      "2026-12-29": 64.51661800000001,
+      "2026-12-30": 136.3333456
     },
     "Gemini": {},
     "Copilot": {}
